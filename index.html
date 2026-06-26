@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CleanCopy | Paste. Remove. Copy.</title>
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="container">
+
+    <header>
+      <h1>CleanCopy</h1>
+      <p class="tagline">
+        Paste. Remove. Copy.
+      </p>
+    </header>
+
+    <div class="card">
+
+      <label>📄 Paste Your Text</label>
+
+      <textarea
+        id="inputText"
+        placeholder="Paste text copied from PDFs, websites, notes, or documents..."
+      ></textarea>
+
+      <label>✂️ Text to Remove</label>
+
+      <textarea
+        id="removeText"
+        class="small-box"
+        placeholder="Examples:
+
+Downloaded from www.example.com
+
+Chapter 3: Data Structures
+Page 12"
+      ></textarea>
+
+      <div class="buttons">
+        <button class="remove" id="removeBtn">
+          Remove Text
+        </button>
+
+        <button class="copy" id="copyBtn">
+          Copy Output
+        </button>
+
+        <button class="clear" id="clearBtn">
+          Clear
+        </button>
+
+        <button class="theme" id="themeBtn">
+          🌙 Dark Mode
+        </button>
+      </div>
+
+      <label>✅ Cleaned Text</label>
+
+      <textarea
+        id="outputText"
+        readonly
+        placeholder="Your cleaned text will appear here..."
+      ></textarea>
+
+      <div class="stats">
+        <div>📄 Words: <span id="words">0</span></div>
+        <div>🔤 Characters: <span id="chars">0</span></div>
+        <div>🗑 Removed: <span id="removed">0</span></div>
+      </div>
+
+    </div>
+
+  </div>
+
+  <div class="toast" id="toast"></div>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
